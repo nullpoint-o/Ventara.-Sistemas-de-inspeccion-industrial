@@ -1,0 +1,472 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* Máximo 2 familias tipográficas en toda la aplicación */
+    --font-display: 'Outfit', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+
+    /* Escala tipográfica cerrada para diapositivas (unidades relativas clamp/rem) */
+    --typo-hero-size: clamp(4.25rem, 4.75rem, 4.75rem);
+    --typo-hero-lh: 1.02;
+    --typo-hero-ls: -0.025em;
+
+    --typo-display-lg-size: clamp(2.625rem, 2.875rem, 2.875rem);
+    --typo-display-lg-lh: 1.06;
+    --typo-display-lg-ls: -0.02em;
+
+    --typo-slide-title-size: clamp(1.75rem, 1.875rem, 1.875rem);
+    --typo-slide-title-lh: 1.2;
+    --typo-slide-title-ls: -0.015em;
+
+    --typo-subtitle-size: clamp(1.375rem, 1.5rem, 1.5rem);
+    --typo-subtitle-lh: 1.35;
+    --typo-subtitle-ls: -0.01em;
+
+    --typo-metric-size: clamp(2rem, 2.125rem, 2.125rem);
+    --typo-metric-lh: 1.05;
+    --typo-metric-ls: -0.02em;
+
+    --typo-metric-sm-size: clamp(1.125rem, 1.25rem, 1.25rem);
+    --typo-metric-sm-lh: 1.1;
+    --typo-metric-sm-ls: -0.015em;
+
+    --typo-card-title-size: clamp(1rem, 1.0625rem, 1.0625rem);
+    --typo-card-title-lh: 1.25;
+    --typo-card-title-ls: -0.01em;
+
+    --typo-eyebrow-size: clamp(0.75rem, 0.8125rem, 0.8125rem);
+    --typo-eyebrow-lh: 1.2;
+    --typo-eyebrow-ls: 0.14em;
+
+    --typo-body-size: clamp(0.8125rem, 0.84375rem, 0.84375rem);
+    --typo-body-lh: 1.42;
+    --typo-body-ls: 0;
+
+    --typo-body-sm-size: clamp(0.8125rem, 0.8125rem, 0.8125rem);
+    --typo-body-sm-lh: 1.34;
+    --typo-body-sm-ls: 0;
+
+    --typo-label-size: clamp(0.6875rem, 0.6875rem, 0.6875rem);
+    --typo-label-lh: 1.2;
+    --typo-label-ls: 0.085em;
+
+    --typo-caption-size: clamp(0.75rem, 0.75rem, 0.75rem);
+    --typo-caption-lh: 1.3;
+    --typo-caption-ls: 0.01em;
+
+    --typo-footer-size: clamp(0.75rem, 0.75rem, 0.75rem);
+    --typo-footer-lh: 1.2;
+    --typo-footer-ls: 0.02em;
+
+    /* Escala tipográfica cerrada para barra de navegación, controles y notas */
+    --typo-ui-brand-size: clamp(1.0625rem, 0.95rem + 0.35vw, 1.1875rem);
+    --typo-ui-nav-size: clamp(0.8125rem, 0.76rem + 0.16vw, 0.875rem);
+    --typo-ui-button-size: clamp(0.75rem, 0.72rem + 0.1vw, 0.8125rem);
+    --typo-ui-counter-size: clamp(0.75rem, 0.72rem + 0.1vw, 0.8125rem);
+    --typo-ui-notes-size: clamp(0.8125rem, 0.76rem + 0.18vw, 0.875rem);
+    --typo-ui-meta-size: clamp(0.6875rem, 0.66rem + 0.08vw, 0.75rem);
+
+    /* Paleta semántica unificada Ventara */
+    --bg-canvas: #071529;
+    --bg-well: #08172C;
+    --surface-card: #112B4F;
+    --surface-elevated: #153560;
+    --border-subtle: #21497A;
+    --border-inner: #1E3E68;
+    --text-primary: #F4F7FB;
+    --text-secondary: #DCE7F5;
+    --text-muted: #A9BCD4;
+    --accent-cyan: #00C2CB;
+    --accent-lime: #9BE564;
+    --accent-amber: #F2A541;
+    --accent-danger: #FF6B6B;
+    --control-line: #31547c;
+    --control-ink: #c9daee;
+    --focus-ring: #81eff4;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-style: normal;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    font-style: normal;
+  }
+}
+
+/* Clases tipográficas únicas del sistema */
+.typo-hero {
+  font-family: var(--font-display);
+  font-size: var(--typo-hero-size);
+  font-weight: 800;
+  font-style: normal;
+  line-height: var(--typo-hero-lh);
+  letter-spacing: var(--typo-hero-ls);
+}
+
+.typo-display-lg {
+  font-family: var(--font-display);
+  font-size: var(--typo-display-lg-size);
+  font-weight: 800;
+  font-style: normal;
+  line-height: var(--typo-display-lg-lh);
+  letter-spacing: var(--typo-display-lg-ls);
+}
+
+.typo-slide-title {
+  font-family: var(--font-display);
+  font-size: var(--typo-slide-title-size);
+  font-weight: 700;
+  font-style: normal;
+  line-height: var(--typo-slide-title-lh);
+  letter-spacing: var(--typo-slide-title-ls);
+}
+
+.typo-subtitle {
+  font-family: var(--font-sans);
+  font-size: var(--typo-subtitle-size);
+  font-weight: 500;
+  font-style: normal;
+  line-height: var(--typo-subtitle-lh);
+  letter-spacing: var(--typo-subtitle-ls);
+}
+
+.typo-metric {
+  font-family: var(--font-display);
+  font-size: var(--typo-metric-size);
+  font-weight: 800;
+  font-style: normal;
+  line-height: var(--typo-metric-lh);
+  letter-spacing: var(--typo-metric-ls);
+  font-variant-numeric: tabular-nums;
+}
+
+.typo-metric-sm {
+  font-family: var(--font-display);
+  font-size: var(--typo-metric-sm-size);
+  font-weight: 800;
+  font-style: normal;
+  line-height: var(--typo-metric-sm-lh);
+  letter-spacing: var(--typo-metric-sm-ls);
+  font-variant-numeric: tabular-nums;
+}
+
+.typo-card-title {
+  font-family: var(--font-display);
+  font-size: var(--typo-card-title-size);
+  font-weight: 700;
+  font-style: normal;
+  line-height: var(--typo-card-title-lh);
+  letter-spacing: var(--typo-card-title-ls);
+}
+
+.typo-eyebrow {
+  font-family: var(--font-sans);
+  font-size: var(--typo-eyebrow-size);
+  font-weight: 600;
+  font-style: normal;
+  line-height: var(--typo-eyebrow-lh);
+  letter-spacing: var(--typo-eyebrow-ls);
+  text-transform: uppercase;
+}
+
+.typo-body {
+  font-family: var(--font-sans);
+  font-size: var(--typo-body-size);
+  font-weight: 400;
+  font-style: normal;
+  line-height: var(--typo-body-lh);
+  letter-spacing: var(--typo-body-ls);
+}
+
+.typo-body-sm {
+  font-family: var(--font-sans);
+  font-size: var(--typo-body-sm-size);
+  font-weight: 400;
+  font-style: normal;
+  line-height: var(--typo-body-sm-lh);
+  letter-spacing: var(--typo-body-sm-ls);
+}
+
+.typo-label {
+  font-family: var(--font-sans);
+  font-size: var(--typo-label-size);
+  font-weight: 700;
+  font-style: normal;
+  line-height: var(--typo-label-lh);
+  letter-spacing: var(--typo-label-ls);
+  text-transform: uppercase;
+}
+
+.typo-caption {
+  font-family: var(--font-sans);
+  font-size: var(--typo-caption-size);
+  font-weight: 500;
+  font-style: normal;
+  line-height: var(--typo-caption-lh);
+  letter-spacing: var(--typo-caption-ls);
+}
+
+.typo-footer {
+  font-family: var(--font-sans);
+  font-size: var(--typo-footer-size);
+  font-weight: 500;
+  font-style: normal;
+  line-height: var(--typo-footer-lh);
+  letter-spacing: var(--typo-footer-ls);
+}
+
+.typo-num {
+  font-variant-numeric: tabular-nums;
+  font-style: normal;
+}
+
+/* Clases tipográficas del interfaz de presentación */
+.typo-ui-brand {
+  font-family: var(--font-display);
+  font-size: var(--typo-ui-brand-size);
+  font-weight: 700;
+  font-style: normal;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+
+.typo-ui-nav {
+  font-family: var(--font-sans);
+  font-size: var(--typo-ui-nav-size);
+  font-weight: 500;
+  font-style: normal;
+  line-height: 1.25;
+}
+
+.typo-ui-button {
+  font-family: var(--font-sans);
+  font-size: var(--typo-ui-button-size);
+  font-weight: 700;
+  font-style: normal;
+  line-height: 1.2;
+}
+
+.typo-ui-counter {
+  font-family: var(--font-sans);
+  font-size: var(--typo-ui-counter-size);
+  font-weight: 600;
+  font-style: normal;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.typo-ui-notes {
+  font-family: var(--font-sans);
+  font-size: var(--typo-ui-notes-size);
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.5;
+}
+
+.typo-ui-meta {
+  font-family: var(--font-sans);
+  font-size: var(--typo-ui-meta-size);
+  font-weight: 500;
+  font-style: normal;
+  line-height: 1.3;
+}
+
+/* Custom scrollbar for dark workspace */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #071529;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1B3B66;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00C2CB;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .risk-route { animation: ventara-route 1.6s linear infinite; }
+  .risk-scan { animation: ventara-scan 2.8s ease-in-out infinite alternate; }
+  .risk-wind { animation: ventara-wind 2.4s ease-in-out infinite alternate; }
+  .risk-rotor { animation: ventara-turn 12s linear infinite; transform-origin: 0 0; }
+}
+@keyframes ventara-route { to { stroke-dashoffset: -33; } }
+@keyframes ventara-scan { from { transform: translateY(-22px); } to { transform: translateY(22px); } }
+@keyframes ventara-wind { from { transform: translateX(-8px); } to { transform: translateX(6px); } }
+@keyframes ventara-turn { to { transform: rotate(360deg); } }
+
+[data-slide-root="11"] [data-anim-row] {
+  background-image:
+    radial-gradient(ellipse 195px 130px at 97% 0%, rgba(0, 194, 203, .18), transparent 85%),
+    radial-gradient(ellipse 160px 125px at 9% 50%, rgba(0, 194, 203, .12), transparent 85%);
+  box-shadow: inset 0 0 26px rgba(0, 194, 203, .15), inset 0 1px 1px rgba(185, 244, 255, .18);
+}
+
+.cover-glass {
+  --glass-frost: blur(4px) saturate(1.38);
+}
+.cover-glass [data-glass-body]::before,
+.cover-glass [data-glass-light]::before,
+.cover-glass [data-glass-light]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+}
+.cover-glass [data-glass-body]::before {
+  z-index: 1;
+  background: linear-gradient(165deg, #d6f5ff10, transparent 38%, #07193330 73%, #07193370);
+  box-shadow: inset 0 2px 3px #ffffff90, inset 3px 0 9px #cdeeff47,
+    inset -3px -4px 8px #dbffff57, inset 0 0 22px 4px #061b343d;
+}
+.cover-glass [data-glass-light]::before {
+  padding: 2.5px;
+  background: radial-gradient(240px circle at var(--lg-mx) var(--lg-my), white, transparent),
+    linear-gradient(142deg, #fff 2%, #dbfcff40 20%, transparent 36%, #b1dbff80 53%, transparent 69%, #fff 96%);
+  mask: linear-gradient(white 0 0) content-box, linear-gradient(white 0 0);
+  mask-composite: exclude;
+}
+.cover-glass [data-glass-light]::after {
+  background: radial-gradient(ellipse 180px 110px at 96% 98%, #b3f6ff42, transparent),
+    linear-gradient(123deg, transparent 12%, #ffffff12 26%, transparent 43%);
+}
+.cover-glass [data-glass-body] > .z-10 {
+  text-shadow: 0 1px 5px #03142ac9;
+}
+
+.cover-glass [data-glass-body] > div,
+.cover-glass [data-glass-body]::before {
+  opacity: var(--glass-reveal, 1);
+}
+.cover-glass [data-glass-body] > svg {
+  opacity: calc(.038 * var(--glass-reveal, 1));
+}
+.cover-glass [data-glass-body] {
+  box-shadow: 0 32px 72px -12px rgb(2 8 20 / calc(.72 * var(--glass-reveal, 1))),
+    0 14px 34px -8px rgb(0 194 203 / calc(.16 * var(--glass-reveal, 1))) !important;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .inspection-hand { transform-origin: 123px 52px; animation: ventara-turn 14s linear infinite; }
+  .inspection-crack { stroke-dasharray: 60; animation: reveal-crack 2.4s ease-out both; }
+}
+@keyframes reveal-crack { from { stroke-dashoffset: 60; } to { stroke-dashoffset: 0; } }
+
+[data-slide-root="4"] .blade-sweep { opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  [data-slide-root="4"] .blade-sweep { animation: blade-sweep 5s ease-in-out infinite; }
+}
+@keyframes blade-sweep {
+  0%, 74%, 100% { opacity: 0; }
+  12%, 58% { opacity: .8; }
+  0% { transform: translateX(-8px); }
+  74%, 100% { transform: translateX(104px); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .height-marker { animation: inspection-height 3.5s ease-in-out infinite alternate; }
+  .cost-marker { animation: inspection-cost 2.8s ease-in-out infinite alternate; }
+}
+@keyframes inspection-height { to { transform: translateY(60px); } }
+@keyframes inspection-cost { to { transform: translateY(-5px); } }
+
+.canvas-panel {
+  --tone: var(--accent-cyan);
+  background: radial-gradient(ellipse 165px 158px at 96% 0%, color-mix(in srgb, var(--tone) 15%, transparent), transparent 86%), var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  overflow: hidden;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .canvas-link { animation: canvas-data 1.8s linear infinite; }
+}
+@keyframes canvas-data { to { stroke-dashoffset: -36; } }
+
+/* Controles compartidos y foco accesible */
+:where(button,select,[tabindex]):focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+.viewer-tool, .media-play {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  color: var(--control-ink);
+  border: 1px solid var(--control-line);
+  border-radius: 9px;
+  cursor: pointer;
+}
+.viewer-tool:hover,.viewer-tool[aria-pressed=true],.media-play:hover {
+  background: #103751;
+  color: var(--focus-ring);
+  border-color: var(--accent-cyan);
+}
+.media-play {
+  position: absolute;
+  z-index: 20;
+  bottom: 10px;
+  left: 10px;
+  border-radius: 50%;
+  background: #071529e6;
+  width: 44px;
+  height: 44px;
+}
+header button, .presenter-bar button, #mobile-slide-select,
+button[aria-label^="Diapositiva"],
+button[aria-label="Poner presentación en pantalla completa"] { min-height: 40px; }
+header button:disabled,.presenter-bar button:disabled { cursor: default; }
+.speaker-pane { max-height: 28dvh; overflow-y: auto; overscroll-behavior: contain; }
+.studio-notes { height: 112px; }
+aside > div:last-child { scrollbar-width: thin; scrollbar-color: #345578 transparent; }
+
+[data-slide-root] .typo-eyebrow { color: var(--accent-cyan); }
+[data-slide-root] .typo-footer { color: var(--text-muted); }
+[data-slide-root="11"] [data-anim-row] { background-color: var(--surface-card); }
+[data-anim-hover] {
+  transition: border-color 0.22s ease;
+}
+
+@media (max-width: 1023px) {
+  #mobile-slide-select { font-size: 16px; }
+  .studio-notes { height: auto; max-height: 34dvh; padding: 14px 16px; }
+  .studio-notes p { font-size: 15px; line-height: 1.5; }
+  header .typo-ui-button { padding-inline: 10px; }
+}
+@media (max-width: 640px) {
+  header .typo-ui-brand { font-size: 16px; }
+  header .typo-ui-button { font-size: 12px; }
+  .presenter-bar { padding-inline: 8px; gap: 4px; justify-content: center; }
+  .presenter-bar > span { display: none; }
+  .presenter-bar > div { gap: 5px; }
+  .presenter-bar button { padding-inline: 8px; }
+}
+@media (max-height: 560px) {
+  .speaker-pane { max-height: 22dvh; padding-block: 6px; }
+  .presenter-bar { height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,*::before,*::after { scroll-behavior: auto !important; transition-duration: 0s !important; }
+}
+@media (min-width: 1024px) and (max-height: 800px) {
+  .studio-notes { height: 96px; padding-block: 10px; }
+  aside button { padding-block: 7px; }
+}
+@media (max-width: 380px) {
+  header .typo-ui-button { max-width: 120px; white-space: normal; line-height: 1.1; }
+  header .typo-ui-brand { font-size: 14px; }
+}
